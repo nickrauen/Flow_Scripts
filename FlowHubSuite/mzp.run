@@ -1,0 +1,7 @@
+name "Flow Hub Suite"
+version 1.0
+treeCopy "*.*" to "$temp\FlowHubSuite_1_0_12\"
+run "$temp\FlowHubSuite_1_0_12\Instalar_Flow_Hub.ms"
+drop "$temp\FlowHubSuite_1_0_12\Instalar_Flow_Hub.ms"
+
+clear temp on reset

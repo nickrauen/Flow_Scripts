@@ -1,0 +1,8 @@
+name "Flow AI Tools"
+version 1.0
+description "Flow AI Tools v1.37.2 - AI Viewport Studio Workflow & Scene Prep"
+
+extract to "$temp\FlowAIToolsInstaller"
+run "Instalar_Flow_AI_Tools.ms"
+drop "Instalar_Flow_AI_Tools.ms"
+clear temp on reset

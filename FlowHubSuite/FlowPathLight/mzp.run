@@ -1,0 +1,8 @@
+name "Flow Path Light"
+version 1.0
+description "Flow Path Light 1.0 - Corona Light Adaptive Array"
+
+extract to "$temp\FlowPathLightInstaller"
+run "Instalar_Flow_Path_Light.ms"
+drop "Instalar_Flow_Path_Light.ms"
+clear temp on reset

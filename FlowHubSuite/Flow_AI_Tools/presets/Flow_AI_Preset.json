@@ -1,0 +1,44 @@
+{
+    "Additional Settings": {
+        "Material Override": "Off",
+        "Material Rendering Level": "Basic Material",
+        "Transparency": true
+    },
+    "Bloom": {
+        "ApplyOnBackground": true,
+        "DirtMapContrib": 1,
+        "DirtMapEnabled": false,
+        "DirtMapImage": "",
+        "Enabled": false,
+        "Quality": 3,
+        "Radius": 10,
+        "Strength": 0.20000000298023224,
+        "Threshold": 0.20000000298023224,
+        "ThresholdSmoothing": 0.800000011920929,
+        "TintColorB": 1,
+        "TintColorG": 1,
+        "TintColorR": 1,
+        "TintContrib": 1
+    },
+    "Lighting And Shadows": {
+        "Ambient Occlusion": {
+            "Enabled": true,
+            "Intensity": 0.699999988079071,
+            "Radius": 23,
+            "Samples": 32
+        },
+        "Auto Display Selected Lights": false,
+        "Default Light Mode": "2 Default Lights",
+        "Highlights": true,
+        "Light Option": "Default Lights",
+        "Progressive Fading Factor": 4,
+        "Quality": "8.0X - High Quality",
+        "Reflections from Environment": true,
+        "Shadows": {
+            "Enabled": false,
+            "Intensity": 1
+        },
+        "Skylights as Ambient Color": true
+    },
+    "Rendering Level": "Advanced"
+}

@@ -1,0 +1,5 @@
+name "Flow Hub"
+version 1.0
+copy "*.*" to "$userscripts\FlowHub\"
+copy "Flow_Hub_Startup.ms" to "$userstartupScripts\"
+run "$userscripts\FlowHub\Flow_Hub.ms"

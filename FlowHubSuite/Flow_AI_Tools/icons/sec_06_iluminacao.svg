@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <!-- 05 ILUMINAÇÃO: Barra branca central com raios simétricos rosa emitindo para cima e para baixo -->
+  <!-- 5 Raios superiores em teal -->
+  <line x1="24" y1="38" x2="10" y2="24" stroke="#3FB8AF" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="37" y1="38" x2="28" y2="18" stroke="#3FB8AF" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="50" y1="38" x2="50" y2="14" stroke="#3FB8AF" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="63" y1="38" x2="72" y2="18" stroke="#3FB8AF" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="76" y1="38" x2="90" y2="24" stroke="#3FB8AF" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- 5 Raios inferiores em teal -->
+  <line x1="24" y1="62" x2="10" y2="76" stroke="#3FB8AF" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="37" y1="62" x2="28" y2="82" stroke="#3FB8AF" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="50" y1="62" x2="50" y2="86" stroke="#3FB8AF" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="63" y1="62" x2="72" y2="82" stroke="#3FB8AF" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="76" y1="62" x2="90" y2="76" stroke="#3FB8AF" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Barra horizontal branca central -->
+  <rect x="10" y="45" width="80" height="10" rx="5" fill="#FFFFFF"/>
+</svg>

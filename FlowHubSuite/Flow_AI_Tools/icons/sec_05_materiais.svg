@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <!-- M2: Shader Ball (Padrão 3ds Max/Corona/V-Ray) com brilho especular teal -->
+  <path d="M 28 84 L 72 84" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+  <path d="M 42 84 L 45 74 L 55 74 L 58 84" stroke="#FFFFFF" stroke-width="4.5" stroke-linejoin="round"/>
+  <circle cx="50" cy="46" r="28" stroke="#FFFFFF" stroke-width="6.5"/>
+  <path d="M 36 32 C 44 25 56 25 64 32 C 58 39 42 39 36 32 Z" fill="#3FB8AF"/>
+  <circle cx="40" cy="29" r="3.5" fill="#3FB8AF"/>
+</svg>

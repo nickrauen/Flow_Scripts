@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <!-- 03 BACKDROP: Ciclorama/sala 3D em perspectiva com paisagem teal ondulada no fundo -->
+  <!-- Barra de piso inferior -->
+  <line x1="12" y1="80" x2="88" y2="80" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round"/>
+  <!-- Montantes verticais e arestas de parede -->
+  <path d="M 18 80 L 18 32 L 36 22 L 36 74" stroke="#FFFFFF" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M 82 80 L 82 32 L 64 22 L 64 74" stroke="#FFFFFF" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Linhas horizontais do fundo -->
+  <line x1="36" y1="22" x2="64" y2="22" stroke="#FFFFFF" stroke-width="4.5"/>
+  <line x1="36" y1="74" x2="64" y2="74" stroke="#FFFFFF" stroke-width="4.5"/>
+  <!-- Linhas diagonais do piso em profundidade -->
+  <line x1="18" y1="80" x2="36" y2="74" stroke="#FFFFFF" stroke-width="4.5"/>
+  <line x1="82" y1="80" x2="64" y2="74" stroke="#FFFFFF" stroke-width="4.5"/>
+  <!-- Silhueta da onda/terreno teal no fundo -->
+  <path d="M 18 56 Q 28 50 36 53 Q 48 59 56 49 Q 66 57 82 53 L 82 62 L 18 62 Z" fill="#3FB8AF"/>
+</svg>

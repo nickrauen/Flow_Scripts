@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <!-- 01 ASPECTO: Retângulo branco com cantos ligeiramente arredondados e barra diagonal teal grossa -->
+  <rect x="14" y="26" width="72" height="48" rx="4" stroke="#FFFFFF" stroke-width="6.5"/>
+  <line x1="15" y1="73" x2="85" y2="27" stroke="#3FB8AF" stroke-width="7" stroke-linecap="round"/>
+</svg>
