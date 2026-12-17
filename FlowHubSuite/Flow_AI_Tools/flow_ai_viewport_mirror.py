@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 """Manual mirror generation and restoration in the Flow AI Tools.
 
-Version: 1.37.2
-Last Updated: 2026-11-27
+Version: 1.37.3
+Last Updated: 2026-12-16
 """
 from pathlib import Path
 
@@ -16,7 +16,7 @@ from pymxs import runtime as rt
 from flow_ai_max_bridge import apply_viewport_preset
 from flow_ai_styles import get_stylesheet
 
-__version__ = SCRIPT_VERSION = "1.37.2"
+__version__ = SCRIPT_VERSION = "1.37.3"
 PACKAGE = Path(__file__).resolve().parent
 VISIBLE_ROWS = 3
 ROW_HEIGHT = 20

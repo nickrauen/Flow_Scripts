@@ -3,13 +3,13 @@
 """
 ================================================================================
 Script:       flow_ai_max_bridge.py
-Version:      1.37.2
-Last Updated: 2026-11-27
+Version:      1.37.3
+Last Updated: 2026-12-16
 Description:  Ponte de comunicação MaxScript/Python para AI Hub
 ================================================================================
 """
-__version__ = "1.37.2"
-SCRIPT_VERSION = "1.37.2"
+__version__ = "1.37.3"
+SCRIPT_VERSION = "1.37.3"
 
 import os
 import sys
@@ -329,8 +329,6 @@ def clean_viewport_capture(
         return {"success": False, "error": "Já existe uma captura de viewport em andamento."}
     _capture_in_progress = True
     try:
-        from PIL import Image
-
         out_dir = output_dir if output_dir and os.path.isdir(output_dir) else get_default_capture_output_dir()
         os.makedirs(out_dir, exist_ok=True)
 
@@ -450,24 +448,29 @@ def clean_viewport_capture(
             )
             """
             cam_name = str(rt.execute(ms_code))
-            with Image.open(raw_path) as raw:
-                raw_w, raw_h = raw.size
-                width = min(raw_w, round(raw_h * aspect))
-                height = min(raw_h, round(raw_w / aspect))
-                if width < 1 or height < 1:
-                    raise ValueError("O buffer do Nitrous é pequeno demais para esse enquadramento.")
-                if width < content_w - 8 or height < target_h - 8:
-                    raise ValueError(f"O Nitrous retornou {width} × {height} px para a área da câmera.")
-                # Crop the extra pixels from viewport borders and the label margin.
-                width = min(width, content_w)
-                height = min(height, target_h)
-                left = (raw_w - width) // 2
-                top = (raw_h - height) // 2
-                image = raw.crop((left, top, left + width, top + height)).convert("RGB")
-                if image.size != (target_w, target_h):
-                    image = image.resize((target_w, target_h), Image.Resampling.LANCZOS)
-                staged_jpg = os.path.join(temp_dir, "capture.jpg")
-                image.save(staged_jpg, "JPEG", quality=95)
+            raw = QtGui.QImage(raw_path)
+            if raw.isNull():
+                raise ValueError("Não foi possível abrir a imagem capturada do Nitrous.")
+            raw_w, raw_h = raw.width(), raw.height()
+            width = min(raw_w, round(raw_h * aspect))
+            height = min(raw_h, round(raw_w / aspect))
+            if width < 1 or height < 1:
+                raise ValueError("O buffer do Nitrous é pequeno demais para esse enquadramento.")
+            if width < content_w - 8 or height < target_h - 8:
+                raise ValueError(f"O Nitrous retornou {width} × {height} px para a área da câmera.")
+            # Crop the extra pixels from viewport borders and the label margin.
+            width = min(width, content_w)
+            height = min(height, target_h)
+            left = (raw_w - width) // 2
+            top = (raw_h - height) // 2
+            image = raw.copy(left, top, width, height).convertToFormat(QtGui.QImage.Format_RGB888)
+            if image.width() != target_w or image.height() != target_h:
+                image = image.scaled(
+                    target_w, target_h, QtCore.Qt.IgnoreAspectRatio, QtCore.Qt.SmoothTransformation
+                )
+            staged_jpg = os.path.join(temp_dir, "capture.jpg")
+            if not image.save(staged_jpg, "JPEG", 95):
+                raise OSError("Não foi possível salvar a captura em JPEG.")
 
             illegal_chars = '\\/:*?"<>|'
             basename = "".join("_" if char in illegal_chars else char for char in cam_name).strip()

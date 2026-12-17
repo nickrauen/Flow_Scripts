@@ -1,12 +1,12 @@
 /*
 ================================================================================
 Script:       Flow_AI_Tools.ms
-Version:      1.37.2
-Last Updated: 2026-11-27
+Version:      1.37.3
+Last Updated: 2026-12-16
 Description:  Loader oficial do Flow AI Tools
 ================================================================================
 */
-global SCRIPT_VERSION = "1.37.2"
+global SCRIPT_VERSION = "1.37.3"
 
 (
     local scriptDir = getFilenamePath (getSourceFileName())

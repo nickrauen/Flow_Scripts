@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.37.3] - 2026-12-16
+
+- [Corrigido] Captura de viewport usa Qt para gerar o JPEG sem depender do Pillow.
+
 ## [1.37.2] - 2026-11-27
 
 - [Corrigido] Objetos agrupados entram como uma linha por grupo e a visibilidade se aplica aos membros.

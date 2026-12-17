@@ -1,14 +1,14 @@
 """Object transforms and visibility saved per camera in the .max scene.
 
-Version: 1.37.2
-Last Updated: 2026-11-27
+Version: 1.37.3
+Last Updated: 2026-12-16
 """
 import json
 
 import pymxs
 from pymxs import runtime as rt
 
-__version__ = SCRIPT_VERSION = "1.37.2"
+__version__ = SCRIPT_VERSION = "1.37.3"
 
 # Private Flow AI Tools storage, separate from Scene Manager's AppData.
 APP_DATA_ID = 0x5FA10B

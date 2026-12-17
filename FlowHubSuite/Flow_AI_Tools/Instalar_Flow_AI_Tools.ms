@@ -1,8 +1,8 @@
 /*
 ================================================================================
-INSTALADOR UNIVERSAL: Flow AI Tools v1.37.2
-Version:      1.37.2
-Last Updated: 2026-11-27
+INSTALADOR UNIVERSAL: Flow AI Tools v1.37.3
+Version:      1.37.3
+Last Updated: 2026-12-16
 Desenvolvido para: Flow Scripts
 ================================================================================
 Instalação 1-Clique Drag-and-Drop para Autodesk 3ds Max:
@@ -13,12 +13,12 @@ Instalação 1-Clique Drag-and-Drop para Autodesk 3ds Max:
 5. Abre imediatamente a interface do Flow AI Tools
 ================================================================================
 */
-global SCRIPT_VERSION = "1.37.2"
+global SCRIPT_VERSION = "1.37.3"
 
 (
     clearListener()
     format "=====================================================\n"
-    format "Instalando Flow AI Tools v1.37.2...\n"
+    format "Instalando Flow AI Tools v1.37.3...\n"
     format "=====================================================\n"
 
     local thisDir = getFilenamePath (getSourceFileName())
@@ -108,7 +108,7 @@ global SCRIPT_VERSION = "1.37.2"
     local mcrCode = "macroScript Flow_AI_Tools\n" + \
                     "category:\"Flow Scripts\"\n" + \
                     "buttonText:\"Flow AI Tools\"\n" + \
-                    "tooltip:\"Flow AI Tools v1.37.2\"\n" + \
+                    "tooltip:\"Flow AI Tools v1.37.3\"\n" + \
                     "Icon:#(\"Flow_AI_Tools\", 1)\n" + \
                     "(\n" + \
                     "    on execute do (\n" + \
@@ -132,7 +132,7 @@ global SCRIPT_VERSION = "1.37.2"
                     "macroScript Flow_AI_Tools\n" + \
                     "category:\"Flow Tools\"\n" + \
                     "buttonText:\"Flow AI Tools\"\n" + \
-                    "tooltip:\"Flow AI Tools v1.37.2\"\n" + \
+                    "tooltip:\"Flow AI Tools v1.37.3\"\n" + \
                     "Icon:#(\"Flow_AI_Tools\", 1)\n" + \
                     "(\n" + \
                     "    on execute do (\n" + \

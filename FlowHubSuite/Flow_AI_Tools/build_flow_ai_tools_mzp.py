@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 """Build and distribute the Flow AI Tools installer.
 
-Version: 1.37.2
-Last Updated: 2026-11-27
+Version: 1.37.3
+Last Updated: 2026-12-16
 """
 import filecmp
 import json
@@ -13,7 +13,7 @@ import shutil
 import subprocess
 import zipfile
 
-__version__ = SCRIPT_VERSION = "1.37.2"
+__version__ = SCRIPT_VERSION = "1.37.3"
 
 WORKSPACE = Path(__file__).resolve().parent
 SCRIPTS = Path(r"C:\Users\Nick\Documents\Antigravity\Scripts")

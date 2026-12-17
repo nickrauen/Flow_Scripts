@@ -3,8 +3,8 @@
 """
 ================================================================================
 Script:       flow_ai_hub_window.py
-Version:      1.37.2
-Last Updated: 2026-11-27
+Version:      1.37.3
+Last Updated: 2026-12-16
 Description:  Janela principal e interface oficial do Flow AI Tools
               Cobertura universal de balões explicativos (tooltips) em todos os
               botões de ação, sub-abas, padrões, rotações, opções e checkboxes.
@@ -30,10 +30,10 @@ def _load_hub_version():
         vpath = os.path.join(os.path.dirname(os.path.abspath(__file__)), "version.json")
         if os.path.exists(vpath):
             with open(vpath, "r", encoding="utf-8") as f:
-                return json.load(f).get("version", "1.37.2")
+                return json.load(f).get("version", "1.37.3")
     except Exception:
         pass
-    return "1.37.2"
+    return "1.37.3"
 
 __version__ = _load_hub_version()
 SCRIPT_VERSION = __version__

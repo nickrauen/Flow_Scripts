@@ -1,14 +1,14 @@
 /*
 ================================================================================
 Script:       Mirror_Flow.ms
-Version:      1.37.2
+Version:      1.37.3
 Engine:       Mirror Flow 1.13.4
-Last Updated: 2026-11-27
+Last Updated: 2026-12-16
 Description:  Motor de reflexos planares para Nitrous integrado ao Flow AI Tools.
 ================================================================================
 */
 global Flow_AI_Hub_Mirror_SourceVersion = "1.13.4"
-global Flow_AI_Hub_Mirror_PanelVersion = "1.37.2"
+global Flow_AI_Hub_Mirror_PanelVersion = "1.37.3"
 
 global MirrorFlow_Rollout
 global MirrorFlow_OriginalMaterials
